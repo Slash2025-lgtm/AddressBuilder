@@ -52,6 +52,7 @@ public class Main {
         System.out.print("Shipping Zip: ");
         String shippingZip = keyboard.nextLine();
         Info.append(" " + shippingZip);
+
         System.out.println(Info);
     }
 }
